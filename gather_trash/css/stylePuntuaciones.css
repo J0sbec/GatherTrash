@@ -1,0 +1,90 @@
+body {
+
+    background-image: url(../imagenes/arbol.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+#puntuaciones{
+    color: aliceblue;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: #4d3e22;
+    border-radius: 100px;
+    margin: 0 20%;
+}
+
+ul {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    display: inline-block;
+}
+
+.navegacion {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.navegacion:hover {
+    background-color: #413114;
+    color: #22a302;
+}
+
+header {
+    background-color: #745f39;
+    color: #60c760;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 1%;
+    border-radius: 150px;
+}
+
+table {
+    margin: 20px auto;
+    padding: 20px;
+    width: 300px;
+    background-color: #745f39c2;
+    border-radius: 10px;
+}
+
+td {
+    margin-bottom: 10px;
+    color: #F5E8E8;
+    font-family: Arial, sans-serif;
+    align-items: text;
+    padding: 10px;
+    background: #ffc171b0;
+    text-align: center;
+}
+
+th {
+    background: #22a302b0;
+    margin-left: 10px;
+    padding: 10px;
+    color: #000000b6;
+    font-family: Arial, sans-serif;
+}
+
+h1{
+    display: inline-block;
+    background: #22a302b0;
+    margin-left: 35%;
+    padding: 10px;
+    color: #000000b6;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}

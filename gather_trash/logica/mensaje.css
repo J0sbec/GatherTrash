@@ -1,0 +1,16 @@
+body {
+	background-image: url(../imagenes/paisaje.jpg);
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+
+#mensaje {
+	background-color: #ffffffa0;
+	color: #000000;
+	font-size: 24px;
+	font-weight: bold;
+	padding: 10px;
+	text-align: center;
+	margin-bottom: 1%;
+	border-radius: 200px;
+}

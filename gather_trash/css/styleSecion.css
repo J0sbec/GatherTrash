@@ -1,0 +1,89 @@
+body {
+	background-image: url(../imagenes/paisaje.jpg);
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center center;
+}
+
+h1 {
+	color: #1e0542;
+	font-family: Arial, sans-serif;
+}
+
+form {
+	margin: 20px auto;
+	padding: 20px;
+	width: 300px;
+	background-color: #7068aca0;
+	border-radius: 10px;
+}
+
+label {
+	display: block;
+	margin-bottom: 10px;
+	color: #F5E8E8;
+	font-family: Arial, sans-serif;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+	display: block;
+	width: 100%;
+	padding-bottom: 10px;
+	margin-bottom: 10px;
+	border: none;
+	border-radius: 5px;
+	font-family: Arial, sans-serif;
+}
+
+input[type="submit"] {
+	background-color: #850061;
+	color: #F5E8E8;
+	border: none;
+	border-radius: 5px;
+	padding: 10px 20px 20px 10px;
+	cursor: pointer;
+	font-family: Arial, sans-serif;
+}
+
+nav {
+	display: flex;
+	justify-content: space-around;
+	background-color: #6f429e;
+	border-radius: 100px;
+}
+
+ul {
+	display: flex;
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
+
+li {
+	display: inline-block;
+}
+
+a {
+	display: block;
+	color: white;
+	text-align: center;
+	padding: 14px 16px;
+	text-decoration: none;
+}
+
+a:hover {
+	background-color: #8d6cac;
+	color: black;
+}
+
+header {
+	background-color: #ffffffa0;
+	color: #000000;
+	font-size: 24px;
+	font-weight: bold;
+	padding: 10px;
+	text-align: center;
+	margin-bottom: 1%;
+}

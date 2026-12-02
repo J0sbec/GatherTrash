@@ -1,0 +1,63 @@
+body{
+
+background: radial-gradient(#002b06, #00550b, #088519, #11c229);
+
+}
+
+#canvas {
+    background-image: url("imagenes/pattern.png");
+    display: block;
+    margin: 0 auto;
+    margin-top: 2%;
+    margin-bottom: 1.5%;
+    box-shadow:-100px 70px 15px #002b06;
+    border: solid;
+
+}
+
+#nomUsuario{
+    color: aliceblue;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: #4d3e22; 
+    border-radius: 100px;
+  margin: 0 20%;
+}
+
+ul {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    display: inline-block;
+}
+
+.navegacion {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.navegacion:hover {
+    background-color: #413114;
+    color: #22a302;
+}
+
+header {
+	background-color: #745f39;
+	color: #60c760;
+	font-size: 24px;
+	font-weight: bold;
+	padding: 10px;
+	text-align: center;
+  margin-bottom: 1%;
+  border-radius: 150px;
+}
